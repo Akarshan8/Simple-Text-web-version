@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleText - Text Simplifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header>
+            <h1>SimpleText</h1>
+            <p>Make your text easier to read and understand</p>
+        </header>
+
+        <section class="text-section">
+            <label for="textInput">Enter your text:</label>
+            <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+            <p id="wordCount" class="counter">Words: 0 | Characters: 0 | Sentences: 0</p>
+        </section>
+
+        <div class="buttons">
+            <button id="runButton" class="run-button">Run</button>
+            <button id="clearButton" class="clear-button">Clear</button>
+        </div>
+
+        <section class="text-section output-section">
+            <label for="textOutput">Simplified text:</label>
+            <textarea id="textOutput" placeholder="Your simplified text will appear here..." readonly></textarea>
+        </section>
+
+        <footer>SimpleText - A beginner Python learning project with a browser demo</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

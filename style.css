@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #F4F5F7;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin: 10px 0 5px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    color: #666666;
+    font-size: 14px;
+}
+
+.text-section {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 165px;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    background: white;
+    color: #222222;
+    font: 15px Arial, sans-serif;
+    line-height: 1.5;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #999999;
+    border-color: #777777;
+}
+
+.counter {
+    margin: 7px 0 0;
+    text-align: right;
+    color: #666666;
+    font-size: 13px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+button {
+    width: 145px;
+    padding: 11px 15px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.run-button {
+    background: #333333;
+    color: white;
+}
+
+.clear-button {
+    background: #DDDDDD;
+    color: #222222;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+footer {
+    margin-top: 25px;
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    button {
+        width: 50%;
+    }
+}
